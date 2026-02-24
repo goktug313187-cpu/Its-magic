@@ -1,0 +1,2 @@
+# Its-magic
+Oyun yapmak
